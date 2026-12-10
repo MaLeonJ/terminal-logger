@@ -1,0 +1,10 @@
+# Archivos temporales
+*.tmp
+*.log
+.terminal_*
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+*~
+*.swp
